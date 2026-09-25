@@ -79,8 +79,7 @@ The pipeline stages map one-to-one with the paper:
 ## 2. Install
 
 ```bash
-git clone https://github.com/xizhu1022/SABER.git
-cd SABER
+# Download this repository (e.g., as a zip archive), then from its root directory:
 pip install -e .                # base
 pip install -e ".[vllm]"        # optional, for accelerated trace generation
 ```

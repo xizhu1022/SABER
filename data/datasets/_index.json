@@ -9,7 +9,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 20205.4,
-      "path": "/common/users/xz778/ckpk/data/datasets/confiqa-qa.jsonl"
+      "path": "data/datasets/confiqa-qa.jsonl"
     },
     {
       "dataset": "confiqa-mr",
@@ -19,7 +19,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 36998.4,
-      "path": "/common/users/xz778/ckpk/data/datasets/confiqa-mr.jsonl"
+      "path": "data/datasets/confiqa-mr.jsonl"
     },
     {
       "dataset": "confiqa-mc",
@@ -29,7 +29,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 36492.9,
-      "path": "/common/users/xz778/ckpk/data/datasets/confiqa-mc.jsonl"
+      "path": "data/datasets/confiqa-mc.jsonl"
     },
     {
       "dataset": "clasheval",
@@ -39,7 +39,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 89093.2,
-      "path": "/common/users/xz778/ckpk/data/datasets/clasheval.jsonl"
+      "path": "data/datasets/clasheval.jsonl"
     },
     {
       "dataset": "redditqa",
@@ -49,7 +49,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 1207.2,
-      "path": "/common/users/xz778/ckpk/data/datasets/redditqa.jsonl"
+      "path": "data/datasets/redditqa.jsonl"
     },
     {
       "dataset": "conflictqa-popqa-llama2-7b",
@@ -59,7 +59,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 22554.0,
-      "path": "/common/users/xz778/ckpk/data/datasets/conflictqa-popqa-llama2-7b.jsonl"
+      "path": "data/datasets/conflictqa-popqa-llama2-7b.jsonl"
     },
     {
       "dataset": "conflictbank-pilot10k",
@@ -69,7 +69,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 137469.6,
-      "path": "/common/users/xz778/ckpk/data/datasets/conflictbank-pilot10k.jsonl"
+      "path": "data/datasets/conflictbank-pilot10k.jsonl"
     },
     {
       "dataset": "conflictbank-pilot100k",
@@ -79,7 +79,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 1376248.9,
-      "path": "/common/users/xz778/ckpk/data/datasets/conflictbank-pilot100k.jsonl"
+      "path": "data/datasets/conflictbank-pilot100k.jsonl"
     },
     {
       "dataset": "triviaqa-huang",
@@ -89,7 +89,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 6327.4,
-      "path": "/common/users/xz778/ckpk/data/datasets/triviaqa-huang.jsonl"
+      "path": "data/datasets/triviaqa-huang.jsonl"
     },
     {
       "dataset": "nq-huang",
@@ -99,7 +99,7 @@
       "n_irrelevant": 0,
       "n_complementary": 0,
       "size_kb": 5116.1,
-      "path": "/common/users/xz778/ckpk/data/datasets/nq-huang.jsonl"
+      "path": "data/datasets/nq-huang.jsonl"
     }
   ]
 }
